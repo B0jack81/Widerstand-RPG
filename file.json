@@ -1,0 +1,358 @@
+{
+  "version": 3,
+  "generator": {
+    "minDepth": 5,
+    "maxDepth": 5,
+    "branchingByStep": [
+      3,
+      3,
+      2,
+      4,
+      3
+    ],
+    "earlyDeathSteps": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "noHintText": true,
+    "places": [
+      "Berlin",
+      "Münster",
+      "München",
+      "Essen",
+      "Turin",
+      "Mailand",
+      "Rom",
+      "Enschede",
+      "Amsterdam",
+      "Ruhrgebiet",
+      "Leipzig",
+      "Hamburg"
+    ]
+  },
+  "groups": {
+    "bloch": {
+      "label": "Künstler",
+      "seed": 4319,
+      "introNote": "Du schreibst im Versteck. Nachrichten sickern herein: Frontberichte, Gerüchte, Flüstern. Die Verse müssen flexibel reagieren — und jede Zeile kann Konsequenzen haben.",
+      "timelineFacts": [
+        "Sommer 1943: die Achse zeigt Risse; die Niederlage in Nordafrika und die Operation Husky (Sizilien, Juli 1943) verändern Europas Kriegsverlauf.",
+        "Ab August 1943 begann Curt Bloch mit ›Het Onderwater-Cabaret‹, eine wöchentliche Satire-Publikation aus dem Versteck.",
+        "Er veröffentlichte zwischen August 1943 und April 1945 insgesamt 95 Hefte mit ca. 483 Gedichten, handgefertigt, minimal, aber wirksam.",
+        "Die Hefte enthielten Collagen aus Zeitungen, politisch-satirische Texte auf Deutsch und Holländisch, trotz größter Gefahr.",
+        "Nach dem Waffenstillstand Italiens (8. Sept. 1943) verschärfte sich die NS-Verfolgung, auch in besetzten Gebieten."
+      ],
+      "italyAnchor": {
+        "title": "Italien erwacht",
+        "promptBits": [
+          "Ein Reim über Italiens Erwachen — wer erwacht wird gesehen.",
+          "Die Satire über Mussolinis Sturz trifft die Stimmung.",
+          "Die Zeile über die Fiats-Streiks trifft nervöses Publikum.",
+          "Der Gedanke an Partisanen im Gebirge schwingt im Reim mit."
+        ]
+      },
+      "contextFragments": [
+        "Nach deiner letzten Entscheidung {LAST}, erreicht das Heft heimlich viele Hände; manche flüstern, manche zittern.",
+        "Die Strophe zieht durch Küche, Werkstatt oder Versteck — jede Leserin, jeder Leser ist Teil der Kette.",
+        "Die Worte riechen nach Tinte, Angst und latenter Hoffnung.",
+        "Ein Helfer fragt, ob die Satire schärfer sein soll; ein anderer warnt vor zu viel Wagnis.",
+        "Deine Seite bleibt kurz — aber die Pointe schlägt tief ein.",
+        "Im Flüsterkurs wird dein Reim zitiert; niemand nennt Namen, aber manche nicken."
+      ],
+      "choices": [
+        {
+          "t": "Ein neues Heft heimlich vervielfältigen.",
+          "tag": "copy"
+        },
+        {
+          "t": "Den Reim über Italien schärfer zuspitzen.",
+          "tag": "sharpen"
+        },
+        {
+          "t": "Nur im engsten Kreis vorlesen.",
+          "tag": "circle"
+        },
+        {
+          "t": "Auf die nächste Ausgabe verzichten; Material sparen.",
+          "tag": "pause"
+        },
+        {
+          "t": "Eine humorvolle Anekdote als Deckung einfügen.",
+          "tag": "distract"
+        }
+      ],
+      "deathEvents": [
+        {
+          "whenMaxStep": 4,
+          "msg": "Die Gestapo hat euer Netzwerk aufgespürt. Die Mappe wird verbrannt; du wirst verhaftet und verschwindest im System."
+        },
+        {
+          "whenMaxStep": 3,
+          "msg": "Ein Verräter enttarnt euch. Die letzten Blätter in deiner Tasche reichen nicht weit — danach: Stille und Akten."
+        }
+      ],
+      "alternateEndings": [
+        {
+          "k": "spread",
+          "msg": "Die Hefte wandern heimlich weiter – du bleibst unsichtbar, doch deine Verse wirken."
+        },
+        {
+          "k": "silence",
+          "msg": "Die Publikation endet – einige Exemplare überleben gedruckt, Erinnerung bleibt fragmentarisch."
+        },
+        {
+          "k": "arrest",
+          "msg": "Die Gestapo kommt, das Heft bleibt in deinem Besitz – der Preis ist dein Schweigen für immer."
+        },
+        {
+          "k": "exile",
+          "msg": "Ein Helfer organisiert deine Flucht ins Ausland – dein Werk lebt dort weiter, aber anders."
+        },
+        {
+          "k": "material",
+          "msg": "Tinte und Papier fehlen; der Widerstand verstummt vor Materialmangel, aber nicht im Geist."
+        },
+        {
+          "k": "underground",
+          "msg": "Du ziehst tiefer in den Untergrund – dein Netzwerk wird kleiner, aber schwerer zu fassen."
+        }
+      ]
+    },
+    "christ": {
+      "label": "Christen",
+      "seed": 8421,
+      "introNote": "Zwischen Kanzel, Hilfe und heimlichen Kopien ist kein sicherer Ort. Worte können retten, verraten oder Märtyrer schaffen.",
+      "timelineFacts": [
+        "Predigten gegen die Euthanasie-Aktionen (z. B. Bischof von Münster 1941) prägen den kirchlichen Widerstand.",
+        "1943 vermehrten sich Verhaftungen von Geistlichen und Laien, die sich gegen das Regime stellten.",
+        "Flugblattaktionen an Universitäten wurden brutal unterdrückt; dennoch entstanden Netzwerke zur Hilfeleistung.",
+        "Viele Gemeinden versteckten Menschen, lieferten falsche Angaben oder organisierten stille Fluchtwege."
+      ],
+      "contextFragments": [
+        "Nach deiner letzten Entscheidung {LAST}, flüstert die Gemeinde – einige bitten um Hilfe, andere zittern.",
+        "Eine Predigt endet, Beobachter sind näher als früher — ein stiller Gruß, und du bist verraten.",
+        "In der Sakristei werden Briefe gefaltet; niemand notiert Namen, aber alle wissen, was zählt.",
+        "Es gibt Hinweise auf Flucht-Routen durch Bauernhöfe, aber wer kennt sie?",
+        "Ein Laie fragt nach einer sicheren Adresse; ein anderer warnt vor schnellem Handeln.",
+        "Die Orgel schweigt nach der Andacht — ihr Klang wird zum Signal zum Aufbruch."
+      ],
+      "choices": [
+        {
+          "t": "Predigt Passage klar verurteilen.",
+          "tag": "sermon"
+        },
+        {
+          "t": "Flugblatt vervielfältigen und übergeben.",
+          "tag": "leaflet"
+        },
+        {
+          "t": "Familie temporär verstecken.",
+          "tag": "harbor"
+        },
+        {
+          "t": "Diskret Lebensmittel geben; kein Wort verlieren.",
+          "tag": "support"
+        },
+        {
+          "t": "Nur in Andeutung predigen; Sicher bleiben.",
+          "tag": "hint"
+        }
+      ],
+      "deathEvents": [
+        {
+          "whenMaxStep": 4,
+          "msg": "Nach einer Andacht kommt die GESTAPO. Du wirst abgeführt; deine Stimme verstummt in den Akten."
+        },
+        {
+          "whenMaxStep": 3,
+          "msg": "Ein Flugblatt führt zur Denunziation. Eltern, die du beschützen wolltest, sind nicht da, wenn du zurückkommst."
+        }
+      ],
+      "alternateEndings": [
+        {
+          "k": "aid",
+          "msg": "Die Unterkunft bleibt geheim – eine Familie überlebt. Deine Tat bleibt allein ihre Geschichte."
+        },
+        {
+          "k": "trial",
+          "msg": "Du wirst angeklagt — ein Prozess ohne Gnade, aber deine Tat bleibt dokumentiert."
+        },
+        {
+          "k": "whisper",
+          "msg": "Die Predigt wird weitergereicht – leise, fragmenthaft, aber bedeutend."
+        },
+        {
+          "k": "cloister",
+          "msg": "Im Kloster findest du Asyl und setzt Hilfe fort – abgeschottet, aber wirksam."
+        },
+        {
+          "k": "exile",
+          "msg": "Du fliehst ins Ausland und setzt die Arbeit im Exil anders fort."
+        },
+        {
+          "k": "covert",
+          "msg": "Die Hilfe verlagert sich ins Verborgene; dein Tun bleibt im Schatten stark."
+        }
+      ]
+    },
+    "worker": {
+      "label": "Arbeiter",
+      "seed": 2987,
+      "introNote": "Werkhallen, Sirenen, Kontrolle. Kleine Gesten können viel bewirken — und sind schwer zu verschweigen.",
+      "timelineFacts": [
+        "Am 5. März 1943 legten Arbeiter in Turin bei Fiat-Mirafiori die Arbeit nieder — der erste große antifaschistische Streik.",
+        "Zwischen 1943 und 1945 entstanden in Norditalien Befreiungsbewegungen unterstützt von Arbeitenden und Partisanen.",
+        "Bombardierungen und Materialmangel erschwerten Arbeit; Sabotage und Schichtwechsel wurden eingesetzt.",
+        "In Sesto San Giovanni streikten Zehntausende im Dezember 1943 — eine der größten Werksstreiks Europas."
+      ],
+      "contextFragments": [
+        "Nach deiner letzten Entscheidung {LAST}, summt die Halle — Spannung liegt in der Luft.",
+        "Ein Vorarbeiter zählt — und bedeutet wortlos, dass du auffällig bist.",
+        "In der Pause werden Codes geflüstert; keine Namen, nur Zeichen.",
+        "Ein kleines Sabotagegerät ist eingebaut; ob es funktioniert, ist ungewiss.",
+        "Manche raten zur Flucht über die Grenze; andere warnen, dass Grenzen überwacht sind.",
+        "Unter den Werktischen findet sich ein Brief an Exilgruppen — aber wer trägt ihn weiter?"
+      ],
+      "choices": [
+        {
+          "t": "Ersatzteil minimal falsch justieren.",
+          "tag": "sabotage-micro"
+        },
+        {
+          "t": "Schichttausch arrangieren, um Kontrollgang zu entgehen.",
+          "tag": "shift"
+        },
+        {
+          "t": "Nur beobachten, keine Aktion.",
+          "tag": "observe"
+        },
+        {
+          "t": "Störung melden als technischen Defekt.",
+          "tag": "stall"
+        },
+        {
+          "t": "Gerüchte über Partisanen streuen.",
+          "tag": "rumor"
+        }
+      ],
+      "deathEvents": [
+        {
+          "whenMaxStep": 4,
+          "msg": "Kontrolleure kommen in die Halle; einige werden abgeführt, du verschwindest im System."
+        },
+        {
+          "whenMaxStep": 3,
+          "msg": "Ein Spitzel meldet deine Aktionen. Gestapo-Einsatz folgt; einige kehren nie heim."
+        }
+      ],
+      "alternateEndings": [
+        {
+          "k": "slow",
+          "msg": "Kleine Sabotage wirkt: Ein Transport bleibt stehen — Wirkung bleibt diffus aber spürbar."
+        },
+        {
+          "k": "strike",
+          "msg": "Das Band steht still für Stunden — Stille spricht laut, aber du musst abtauchen."
+        },
+        {
+          "k": "caught",
+          "msg": "Ein Protokoll enthält deine Handschrift; es folgt Festnahme und Deportation."
+        },
+        {
+          "k": "exile",
+          "msg": "Du überquerst die Grenze und findest Exilarbeit — dein Kampf geht weiter, anderswo."
+        },
+        {
+          "k": "survive",
+          "msg": "Ihr bleibt im Untergrund, überlebt die Zeit und werdet stumme Zeugende."
+        },
+        {
+          "k": "eloquence",
+          "msg": "Ein stiller Hinweis entzündet Gespräch — Aufmerksamkeit, die langfristig Wirkung entfaltet."
+        }
+      ]
+    }
+  },
+  "contextTemplates": {
+    "base": [
+      "{FACT} {ANCHOR} {FRAG}",
+      "{ANCHOR} {FACT} {FRAG}",
+      "{FRAG} {ANCHOR} {FACT}"
+    ],
+    "anchorBits": {
+      "bloch": [
+        "Dein Blatt kreist um »Italien erwacht«. Die Wörter atmen Rebellion.",
+        "Die Satire trifft den Nerv – lacht leise, aber trifft laut.",
+        "Dein Gedicht riecht nach Klebstoff, Angst und Hoffnung.",
+        "Die Seite ist kurz, der Reim scharf — und gefährlich."
+      ],
+      "christ": [
+        "Die Kanzel schweigt kurz — und trägt dein Wort heimlich weiter.",
+        "Ein Satz brennt sich ein; in der Kirche flüstert man von Hoffnung.",
+        "Andacht endet, Beobachtung beginnt.",
+        "Predigt wird Botschaft, und Botschaft wird Risiko."
+      ],
+      "worker": [
+        "Maschinenbrummen übertönt Flüstern — doch das Flüstern bleibt.",
+        "Sirenen heulen, und in der Halle wächst leise Widerstand.",
+        "Ein Handgriff reicht, um Schraube ins Stolpern zu bringen.",
+        "Werkplatz, Flüstern, kleine Gesten — große Wirkung."
+      ]
+    },
+    "lastChoiceRef": [
+      "Zuletzt hast du «{LASTTXT}» gewählt.",
+      "Vorher war dein Schritt: «{LASTTXT}» gewählt.",
+      "Der letzte Entschluss: «{LASTTXT}» gewählt.",
+      "Dein vorheriger Schritt: «{LASTTXT}» gewählt."
+    ]
+  },
+  "fatalChoiceMap": {
+    "bloch": {
+      "1": [
+        1
+      ],
+      "2": [
+        2
+      ],
+      "3": [
+        3
+      ],
+      "4": [
+        1,
+        3
+      ]
+    },
+    "christ": {
+      "1": [
+        2
+      ],
+      "2": [
+        1,
+        3
+      ],
+      "3": [
+        2
+      ],
+      "4": [
+        3
+      ]
+    },
+    "worker": {
+      "1": [
+        3
+      ],
+      "2": [
+        1,
+        2
+      ],
+      "3": [
+        4
+      ],
+      "4": [
+        2
+      ]
+    }
+  }
+}
